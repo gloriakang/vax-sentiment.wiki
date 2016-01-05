@@ -1,9 +1,8 @@
 # Vaccination sentiment network analysis
 
 ## Introduction
-### Background
 - vaccination sentiment: hesitancy, confidence, complacency
-- Objective:
+- the objective of this study is:
 
 ## Methods
 ### Twitter data
