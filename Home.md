@@ -1,4 +1,4 @@
-# Vaccination sentiment network analysis
+# network analysis of vaccination beliefs and sentiment
 
 ## Introduction
 - vaccination sentiment: hesitancy, confidence, complacency
